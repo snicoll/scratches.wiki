@@ -3,6 +3,7 @@ Configuration properties change between `1.2.4.RELEASE` and `1.3.0.BUILD-SNAPSHO
 The following keys were **added**:
 
 .New keys in `1.3.0.BUILD-SNAPSHOT`
+[width="80%",cols="3,^2,10",options="header"]
 |======================
 |Key  |Default value |Description
 |`endpoints.cors.allow-credentials` | |Set whether credentials are supported.
